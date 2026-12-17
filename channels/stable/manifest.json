@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.wenwen.wardrobe",
+  "minSdk": 33,
+  "apkUrl": "https://github.com/song0333/wenwen-wardrobe-updates/releases/download/v0.1.0-test.4.1/wenwen-wardrobe-v0.1.0-test.4.1.apk",
+  "apkSize": 41683358,
+  "sha256": "9c2fb79a98df42e4af95ed56da58b077cd77a58ad0527032f8d55e58c2aa9d67",
+  "publishedAt": "2026-12-17T10:05:36Z",
+  "mandatory": false,
+  "channel": "stable",
+  "versionName": "0.0.0",
+  "versionCode": 1,
+  "releaseNotes": "暂无稳定版"
+}
